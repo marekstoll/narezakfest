@@ -694,7 +694,7 @@ body.consent-open{overflow:hidden}
   nám. L. Svobody 2, 257 68 Dolní Kralovice
 </a>
         <div class="hero-btns">
-          <a class="btn btn-primary" href="#vstupenky">Vstupenky</a>
+          <a class="btn btn-primary" href="https://www.smsticket.cz/vstupenky/78350-narezakfest?utm_campaign=smsticket-prodejni-tlacitko" target="_blank" rel="noopener noreferrer">Vstupenky</a>
           <a class="btn btn-secondary" href="#lineup">Zobrazit line-up</a>
         </div>
       </div>
@@ -806,7 +806,16 @@ body.consent-open{overflow:hidden}
         <div class="ticket-cta">
           <div class="ticket-cta-in">
             <h3>Kup si vstup</h3>
-            <span class="btn btn-primary" aria-disabled="true">SMS Ticket – prodej bude oznámen</span>
+            <a title="Předprodej akce" target="_blank" rel="noopener noreferrer" class="smsticket-ibutton" href="https://www.smsticket.cz/vstupenky/78350-narezakfest?utm_campaign=smsticket-prodejni-tlacitko">Předprodej akce</a>
+            <script>
+              (function() {
+                var po = document.createElement('script');
+                po.async = true;
+                po.src = 'https://www.smsticket.cz/static/scripts/widgets/SaleAnchorSmall.js';
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(po, s);
+              })();
+            </script>
           </div>
         </div>
       </div>
@@ -823,13 +832,21 @@ body.consent-open{overflow:hidden}
       </div>
 
 <div class="partners">
-  <div class="partner partner--pending">bude oznámeno</div>
+  <a class="partner" href="https://www.dobrykraj.cz/" target="_blank" rel="noopener noreferrer">
+    <img src="images/nf-14-32207cea.webp" alt="Partner festivalu AGNES" loading="lazy" decoding="async" width="480" height="363">
+  </a>
 
-  <div class="partner partner--pending">bude oznámeno</div>
+  <a class="partner" href="https://www.stockspirits.com/cs#brands" target="_blank" rel="noopener noreferrer">
+    <img src="images/nf-15-059cebdc.webp" alt="Partner festivalu Stock Spirits" loading="lazy" decoding="async" width="480" height="138">
+  </a>
 
- <div class="partner partner--pending">bude oznámeno</div>
+ <a class="partner" href="https://videoxpert.cz/" target="_blank" rel="noopener noreferrer">
+  <img src="images/nf-16-ad60545d.webp" alt="Partner festivalu VideoXpert" loading="lazy" decoding="async" width="480" height="95">
+  </a>
 
-  <div class="partner partner--pending">bude oznámeno</div>
+  <a class="partner" href="https://www.letoviskochobot.cz/cs/" target="_blank" rel="noopener noreferrer">
+  <img src="images/nf-17-5b9b1250.webp" alt="Partner festivalu Letovisko Chobot" loading="lazy" decoding="async" width="480" height="304">
+</a>
 </div>
     </div>
   </section>
