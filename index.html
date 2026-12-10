@@ -659,6 +659,24 @@ body.consent-open{overflow:hidden}
 .cookie-consent__close{position:absolute;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:#171717;color:var(--text);font:inherit;font-size:28px;line-height:1;cursor:pointer}
 .cookie-consent__close:hover{border-color:var(--accent)}
 .cookie-consent__close:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Mobile-only optical partner sizes and equal visible gaps. */
+@media(max-width:760px){
+.partners .partner{position:relative;overflow:visible}
+.partners .partner:nth-child(1){--logo-scale:.85;--logo-height:48px;--logo-offset:0px}
+.partners .partner:nth-child(2){--logo-scale:.55;--logo-height:31px;--logo-offset:0px}
+.partners .partner:nth-child(3){--logo-scale:.68;--logo-height:26px;--logo-offset:0px}
+.partners .partner:nth-child(4){--logo-scale:.9;--logo-height:50px;--logo-offset:0px}
+.partners .partner:nth-child(5){--logo-scale:.8;--logo-height:24px;--logo-offset:5px}
+.partners .partner:nth-child(6){--logo-scale:1.5;--logo-height:54px;--logo-offset:0px}
+.partners .partner:nth-child(7){--logo-scale:1.2;--logo-height:62px;--logo-offset:0px}
+.partners .partner:nth-child(8){--logo-scale:.9;--logo-height:36px;--logo-offset:0px}
+.partners .partner img{transform:scale(var(--logo-scale));transform-origin:center}
+  .partners{gap:24px;max-width:240px}
+  .partners .partner{height:var(--logo-height);min-height:0;padding:0;transform:none}
+  .partners .partner img{position:absolute;left:50%;top:calc(50% + var(--logo-offset));width:auto;height:auto;max-width:190px;max-height:56px;transform:translate(-50%,-50%) scale(var(--logo-scale));transform-origin:center}
+  .partners .partner--jager img{width:190px;max-height:none}
+}
 </style>
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="800"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:image:alt" content="Atmosféra hudebního festivalu NÁŘEZÁKFEST"><script src="assets/consent.js?v=20261113" defer></script><script src="assets/youtube.js" defer></script></head>
 <body>
