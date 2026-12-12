@@ -80,6 +80,10 @@
         },
         {
           "@type": "MusicGroup",
+          "name": "ROKLE"
+        },
+        {
+          "@type": "MusicGroup",
           "name": "ANFALL",
           "sameAs": "https://www.instagram.com/anfall_band/"
         },
@@ -573,13 +577,14 @@ h2{margin-inline-start:-.035em}
 .hero-grid .mini{min-width:0;padding:20px 24px;border:1px solid #ffffff24;border-radius:22px;background:linear-gradient(120deg,#080808b8,#23232380);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 12px 30px #0002}
 .hero-grid .v{color:var(--text);white-space:nowrap}
 
-/* Read down the first two bands, then the remaining two on the right. */
-.lineup-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(156px,auto));gap:32px 68px;max-width:none;padding-block:0}
+/* Read down the first three bands, then the remaining two on the right. */
+.lineup-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(156px,auto));gap:32px 68px;max-width:none;padding-block:0}
 .band-row{--band-color:var(--accent);display:grid;grid-template-columns:128px minmax(0,1fr);align-items:center;gap:28px;min-width:0;min-height:156px;padding:12px 0}
 .band-row:nth-child(1){grid-column:1;grid-row:1}
 .band-row:nth-child(2){grid-column:1;grid-row:2}
-.band-row:nth-child(3){--band-color:var(--orange);grid-column:2;grid-row:1}
-.band-row:nth-child(4){--band-color:var(--accent);grid-column:2;grid-row:2}
+.band-row:nth-child(3){--band-color:var(--orange);grid-column:1;grid-row:3}
+.band-row:nth-child(4){--band-color:var(--orange);grid-column:2;grid-row:1}
+.band-row:nth-child(5){--band-color:var(--accent);grid-column:2;grid-row:2}
 .band-disc{width:128px;height:128px}
 .band-disc img{padding:12px}
 .band-copy{max-width:none}
@@ -772,7 +777,11 @@ body.consent-open{overflow:hidden}
       <div class="band-disc"><img src="images/nf-02-7d40dfb9.webp" width="384" height="184" alt="Logo kapely STÍNOVLAS" loading="lazy" decoding="async"></div>
       <div class="band-copy"><div class="band-meta"><span class="band-time">—</span><span class="band-link-icon" aria-hidden="true" style="visibility:hidden">↗</span></div>
       <h3 class="band-strip"><span class="band-marquee"><span class="band-name">STÍNOVLAS</span><span class="band-name" aria-hidden="true">STÍNOVLAS</span></span></h3></div>
-    </a><a class="band-row" href="https://www.instagram.com/anfall_band/" target="_blank" rel="noopener noreferrer" aria-label="ANFALL, Instagram">
+    </a><div class="band-row">
+      <div class="band-disc"><img src="images/ROKLE-transparent.webp" width="1080" height="720" alt="Logo kapely ROKLE" loading="lazy" decoding="async"></div>
+      <div class="band-copy"><div class="band-meta"><span class="band-time">—</span><span class="band-link-icon" aria-hidden="true" style="visibility:hidden">↗</span></div>
+      <h3 class="band-strip"><span class="band-marquee"><span class="band-name">ROKLE</span><span class="band-name" aria-hidden="true">ROKLE</span></span></h3></div>
+    </div><a class="band-row" href="https://www.instagram.com/anfall_band/" target="_blank" rel="noopener noreferrer" aria-label="ANFALL, Instagram">
       <div class="band-disc"><img src="images/nf-03-668a7440.webp" width="384" height="299" alt="Logo kapely ANFALL" loading="lazy" decoding="async"></div>
       <div class="band-copy"><div class="band-meta"><span class="band-time">—</span><span class="band-link-icon" aria-hidden="true" style="visibility:hidden">↗</span></div>
       <h3 class="band-strip"><span class="band-marquee"><span class="band-name">ANFALL</span><span class="band-name" aria-hidden="true">ANFALL</span></span></h3></div>
